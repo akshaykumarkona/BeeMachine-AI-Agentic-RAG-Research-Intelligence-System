@@ -1,21 +1,26 @@
-streamlit
-langchain
-langchain-core
-langchain-community
-langchain-chroma
-langchain-huggingface
-langgraph
+# Application Framework
+streamlit>=1.45,<2
 
+# AI Workflow Orchestration
+langgraph>=0.6,<2
+
+# Vector Database and Retrieval
 chromadb
-sentence-transformers
-huggingface-hub
+langchain-chroma>=0.2,<2
+langchain-huggingface>=0.3,<2
 
-google-generativeai
-google-api-python-client>=2.100.0
-google-search-results
+# Semantic Embeddings
+sentence-transformers>=4,<7
 
-wikipedia
-requests
-protobuf
-pydantic
-typing_extensions
+# Google Gemini Integration
+google-genai>=1.30,<3
+
+# External Search and HTTP
+ddgs>=9,<10
+requests>=2.32,<3
+
+# Structured Output Validation
+pydantic>=2.10,<3
+
+# Observability and Monitoring
+langsmith

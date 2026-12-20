@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# API credentials
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+!.env.example
+!secrets.example.toml
+
+# Evaluation and testing
+evaluation_results/
+backend_evaluation.py
+evaluation_dataset*.csv
+
+# Runtime database
+search_budget.sqlite3
+search_budget.sqlite3-journal
+search_budget.sqlite3-wal
+search_budget.sqlite3-shm
+
+# ChromaDB temporary database files
+chroma.sqlite3-journal
+chroma.sqlite3-wal
+chroma.sqlite3-shm
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.cache/
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
