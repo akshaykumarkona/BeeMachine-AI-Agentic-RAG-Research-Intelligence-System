@@ -1,14 +1,6 @@
 # BeeMachine AI — Adaptive RAG Research Assistant using LangGraph
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-Workflow%20Orchestration-1C3C3C)
-![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?logo=google)
-![Streamlit](https://img.shields.io/badge/Streamlit-Application-FF4B4B?logo=streamlit&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-Embeddings-FFD21E?logo=huggingface)
-![LangSmith](https://img.shields.io/badge/LangSmith-Observability-purple)
-![Architecture](https://img.shields.io/badge/Architecture-Adaptive%20RAG-blue)
-![Version](https://img.shields.io/badge/Version-2.0-brightgreen)
+**BeeMachine AI — Bringing adaptive, evidence-driven Generative AI to scientific research.**
 
 An intelligent, cost-optimized research assistant powered by Adaptive Retrieval-Augmented Generation (RAG), LangGraph, Google Gemini, semantic retrieval, LLM-as-a-Judge evaluation, and intelligent source routing.
 
@@ -293,14 +285,6 @@ BeeMachine AI V2.0 consists of six major architectural layers.
 - SQLite-backed search budget.
 - API credential management.
 - Controlled failure handling.
-
-### Executable LangGraph Workflow
-
-The following diagram is generated directly from the compiled LangGraph implementation.
-
-![Executable LangGraph Workflow](assets/langgraph_workflow.png)
-
-The detailed system architecture describes the internal responsibilities of the application, while the executable workflow represents the actual graph nodes and conditional transitions.
 
 ---
 
@@ -903,7 +887,7 @@ DB1_EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 DB2_EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 
 SERPAPI_API_KEY = ""
-SERPAPI_DAILY_LIMIT = "0"
+SERPAPI_DAILY_LIMIT = "10"
 SERPAPI_CACHE_TTL = "604800"
 SERPAPI_ALLOW_STABLE = "false"
 
@@ -1106,8 +1090,7 @@ This project demonstrates the practical application of:
 
 AI Engineer | Data Scientist | Research Assistant
 
-Master of Science in Data Science & Analytics
-Kansas State University
+Master of Science in Data Science & Analytics, Kansas State University
 
 [GitHub Profile](https://github.com/akshaykumarkona)
 
@@ -1132,5 +1115,3 @@ Acknowledgments to:
 - SerpAPI.
 
 ---
-
-**BeeMachine AI — Bringing adaptive, evidence-driven Generative AI to scientific research.**
