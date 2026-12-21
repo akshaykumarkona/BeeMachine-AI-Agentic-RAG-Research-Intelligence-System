@@ -1,11 +1,12 @@
-# BeeMachine AI — Adaptive RAG Research Assistant using LangGraph
+# BeeMachine AI - Agentic RAG & Research Intelligence System
 
-**BeeMachine AI — Bringing adaptive, evidence-driven Generative AI to scientific research.**
+**Adaptive Retrieval. Intelligent Orchestration. Evidence-Driven Generation.**
 
-An intelligent, cost-optimized research assistant powered by Adaptive Retrieval-Augmented Generation (RAG), LangGraph, Google Gemini, semantic retrieval, LLM-as-a-Judge evaluation, and intelligent source routing.
+BeeMachine AI is an evaluation-driven, cost-optimized Generative AI research intelligence system built using Agentic RAG, LangGraph, Google Gemini, semantic retrieval, and LLM-as-a-Judge evaluation.
 
-BeeMachine AI transforms laboratory information, scientific literature, entomology knowledge, and external information sources into an accessible conversational research experience.
+The system dynamically orchestrates multiple knowledge sources, evaluates generated responses, retrieves additional evidence when necessary, and delivers grounded, citation-backed answers through an adaptive, quality-controlled AI workflow.
 
+Designed to balance response quality, retrieval efficiency, operational cost, and observability.
 ---
 
 ## Live Application
