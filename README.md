@@ -6,7 +6,8 @@ BeeMachine AI is an evaluation-driven, cost-optimized Generative AI research int
 
 The system dynamically orchestrates multiple knowledge sources, evaluates generated responses, retrieves additional evidence when necessary, and delivers grounded, citation-backed answers through an adaptive, quality-controlled AI workflow.
 
-Designed to balance response quality, retrieval efficiency, operational cost, and observability.
+**Designed to balance response quality, retrieval efficiency, operational cost, and observability.**
+
 ---
 
 ## Live Application
