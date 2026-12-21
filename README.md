@@ -1,4 +1,4 @@
-## BeeMachine AI - Agentic RAG & Research Intelligence System
+# BeeMachine AI - Agentic RAG & Research Intelligence System
 
 **Adaptive Retrieval. Intelligent Orchestration. Evidence-Driven Generation.**
 
