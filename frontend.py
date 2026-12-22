@@ -814,13 +814,42 @@ def cited_references(message):
     ids = {int(n.strip()) for group in groups for n in group.split(",")}
     return [(i, item) for i, item in enumerate(message.get("evidence", []), 1) if i in ids]
 
+def get_cited_source_label(message):
+    source_labels = {
+        "db1": "🏛️ Lab KB",
+        "db2": "📚 Scientific KB",
+        "wiki": "🌐 Wikipedia",
+        "free": "🌍 Free Web Search",
+        "scholarly": "🔬 Scholarly Search",
+        "crossref": "🔬 CrossRef",
+        "semantic_scholar": "🔬 Semantic Scholar",
+        "google": "🔎 Google Search"
+    }
+
+    sources = []
+
+    for _, item in cited_references(message):
+        source = item.get("source", "")
+        label = source_labels.get(source, "📄 Unknown Source")
+
+        if label not in sources:
+            sources.append(label)
+
+    if sources:
+        return " + ".join(sources)
+
+    if message.get("source") == "general":
+        return "🧠 General knowledge (not externally verified)"
+
+    return "📄 No cited sources"
 
 def render_answer_metadata(message):
     source = message.get("source")
     label, icon, css = SOURCE_DETAILS.get(source, ("Research assistant", "🐝", ""))
     chips = []
     if approved(message):
-        chips.append(f'<span class="meta-item {css}">{icon} {html.escape(label)}</span>')
+        cited_label = get_cited_source_label(message)
+        chips.append(f'<span class="meta-item">{html.escape(cited_label)}</span>')
         chips.append('<span class="meta-item">🧠 Gemini</span>')
         chips.append(f'<span class="meta-item source-greeting">✓ Quality: {message["score"]:.1f}/10</span>')
     elif message.get("status") == "rejected":

@@ -189,8 +189,20 @@ def _gemini_call(prompt, system, judge=False, role='generator'):
             model=model, contents=prompt, config=config)
         answer = (response.text or '').strip()
     except Exception as exc:
-        # Avoid transmitting raw provider errors containing request data.
-        raise RuntimeError('Gemini call failed: ' + type(exc).__name__) from None
+        status = getattr(exc, "code", None)
+
+        logger.error(
+            "Gemini failed | role=%s | model=%s | "
+            "error_type=%s | status=%s",
+            role,
+            model,
+            type(exc).__name__,
+            status
+        )
+
+        raise RuntimeError(
+            f"Gemini call failed: {type(exc).__name__}"
+        ) from None
     usage = response.usage_metadata
     if usage is not None:
         trace_metadata(
